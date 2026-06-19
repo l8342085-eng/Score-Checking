@@ -1,0 +1,21 @@
+{
+  "name": "score-checking",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli.js serve",
+    "check": "node src/cli.js check",
+    "check:manual": "node src/cli.js check-manual",
+    "login": "node src/cli.js login",
+    "test-email": "node src/cli.js test-email",
+    "schedule:install": "node src/cli.js schedule-install",
+    "schedule:uninstall": "node src/cli.js schedule-uninstall",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "nodemailer": "^9.0.1",
+    "playwright-core": "^1.49.1"
+  },
+  "devDependencies": {}
+}
